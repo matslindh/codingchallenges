@@ -17,6 +17,10 @@ def rs(path):
     return open(path, encoding='utf-8').read().splitlines()
 
 
+def lines_as_1d_ints(path):
+    return list(map(int, rs(path)))
+
+
 def as_board(path):
     lines = rs(path)
     ret = []
